@@ -1,0 +1,45 @@
+.tile {
+  width: 50px;
+  height: 50px;
+  border: 2px solid #333;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.tile:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.tile.selected {
+  border-color: #fff;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+  transform: scale(1.1);
+}
+
+.tile-red {
+  background: linear-gradient(135deg, #ff6b6b, #ee5a52);
+  color: white;
+}
+
+.tile-blue {
+  background: linear-gradient(135deg, #4a90e2, #357abd);
+  color: white;
+}
+
+.tile-green {
+  background: linear-gradient(135deg, #45b7d1, #96ceb4);
+  color: white;
+}
+
+.tile-yellow {
+  background: linear-gradient(135deg, #ffeaa7, #fdcb6e);
+  color: #2d3436;
+} 
